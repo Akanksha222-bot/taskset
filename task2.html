@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intermediate HTML, CSS, JS Task</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <h1>ApexPlanet Demo</h1>
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#todo">To‑Do List</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <!-- Contact form -->
+    <section id="contact" class="card">
+      <h2>Contact Form</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name*</label>
+          <input type="text" id="name" required />
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email*</label>
+          <input type="email" id="email" required />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message*</label>
+          <textarea id="message" rows="4" required></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <button type="submit">Send</button>
+        <p class="success" id="successMsg"></p>
+      </form>
+    </section>
+
+    <!-- To‑Do list -->
+    <section id="todo" class="card">
+      <h2>To‑Do List</h2>
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Add a new task" />
+        <button id="addTaskBtn">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
